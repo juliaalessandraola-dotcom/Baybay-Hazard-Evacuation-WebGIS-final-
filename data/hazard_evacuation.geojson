@@ -1,0 +1,312 @@
+{
+  "type": "FeatureCollection",
+  "name": "Baybay_City_Hazard_Evacuation_2026",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1,
+        "name": "Brgy. Sabang Coastal Floodplain",
+        "feature_type": "Flood",
+        "risk_level": "High",
+        "latitude": 10.6745,
+        "longitude": 124.7965,
+        "capacity_or_notes": "Severe storm surge and riverine overflow risk during typhoons; immediate evacuation required. Nearest listed evacuation center: Baybay City Gymnasium (Poblacion) (approx. 305 m from mapped zone boundary).",
+        "nearest_evacuation_center": "Baybay City Gymnasium (Poblacion)",
+        "distance_to_nearest_center_m": 305
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[124.7945, 10.6725], [124.7985, 10.6725], [124.7985, 10.6765], [124.7945, 10.6765], [124.7945, 10.6725]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 2,
+        "name": "Brgy. Poblacion Zone 1–4 Lowlands",
+        "feature_type": "Flood",
+        "risk_level": "High",
+        "latitude": 10.6778,
+        "longitude": 124.7995,
+        "capacity_or_notes": "Frequent urban drainage overflow and Pagbanganan River backflow during heavy rainfall. Nearest listed evacuation center: Baybay City Gymnasium (Poblacion) (approx. 0 m from mapped zone boundary).",
+        "nearest_evacuation_center": "Baybay City Gymnasium (Poblacion)",
+        "distance_to_nearest_center_m": 0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[124.79775, 10.676], [124.80125, 10.676], [124.80125, 10.6795], [124.79775, 10.6795], [124.79775, 10.676]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 3,
+        "name": "Brgy. Candadam Flood Zone",
+        "feature_type": "Flood",
+        "risk_level": "Moderate",
+        "latitude": 10.6685,
+        "longitude": 124.8035,
+        "capacity_or_notes": "Moderate sheet flooding along low-lying rice fields and creek channels. Nearest listed evacuation center: Brgy. Candadam Covered Court & Hall (approx. 33 m from mapped zone boundary).",
+        "nearest_evacuation_center": "Brgy. Candadam Covered Court & Hall",
+        "distance_to_nearest_center_m": 33
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[124.8015, 10.6665], [124.8055, 10.6665], [124.8055, 10.6705], [124.8015, 10.6705], [124.8015, 10.6665]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 4,
+        "name": "Brgy. Kilim Coastal & Creek Basin",
+        "feature_type": "Flood",
+        "risk_level": "Moderate",
+        "latitude": 10.692,
+        "longitude": 124.7955,
+        "capacity_or_notes": "Moderate flood susceptibility near creek outlet and coastal highway. Nearest listed evacuation center: Brgy. Kilim Elementary School (approx. 77 m from mapped zone boundary).",
+        "nearest_evacuation_center": "Brgy. Kilim Elementary School",
+        "distance_to_nearest_center_m": 77
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[124.7935, 10.69], [124.7975, 10.69], [124.7975, 10.694], [124.7935, 10.694], [124.7935, 10.69]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 5,
+        "name": "Brgy. Pangasungan Lower Plain",
+        "feature_type": "Flood",
+        "risk_level": "Low",
+        "latitude": 10.7415,
+        "longitude": 124.792,
+        "capacity_or_notes": "Low flood risk; localized waterlogging only during extreme prolonged monsoon rains. Nearest listed evacuation center: Visayas State University (VSU) Gymnatorium (approx. 254 m from mapped zone boundary).",
+        "nearest_evacuation_center": "Visayas State University (VSU) Gymnatorium",
+        "distance_to_nearest_center_m": 254
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[124.79, 10.7395], [124.794, 10.7395], [124.794, 10.7435], [124.79, 10.7435], [124.79, 10.7395]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 6,
+        "name": "Brgy. Hipusngo Agricultural Basin",
+        "feature_type": "Flood",
+        "risk_level": "Low",
+        "latitude": 10.659,
+        "longitude": 124.812,
+        "capacity_or_notes": "Minor surface runoff accumulation; generally passable for light vehicles. Nearest listed evacuation center: Brgy. Candadam Covered Court & Hall (approx. 1076 m from mapped zone boundary).",
+        "nearest_evacuation_center": "Brgy. Candadam Covered Court & Hall",
+        "distance_to_nearest_center_m": 1076
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[124.81, 10.657], [124.814, 10.657], [124.814, 10.661], [124.81, 10.661], [124.81, 10.657]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 7,
+        "name": "Brgy. Gaas Mountain Slope Sector",
+        "feature_type": "Landslide",
+        "risk_level": "High",
+        "latitude": 10.715,
+        "longitude": 124.838,
+        "capacity_or_notes": "Steep weathered volcanic slopes along Baybay-Abuyog road; high debris-flow hazard. Nearest listed evacuation center: Brgy. Gaas Barangay Hall & Covered Court (approx. 384 m from mapped zone boundary).",
+        "nearest_evacuation_center": "Brgy. Gaas Barangay Hall & Covered Court",
+        "distance_to_nearest_center_m": 384
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[124.838, 10.718], [124.841, 10.712], [124.835, 10.712], [124.838, 10.718]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 8,
+        "name": "Brgy. Bitanhuan Upland Ridge",
+        "feature_type": "Landslide",
+        "risk_level": "High",
+        "latitude": 10.698,
+        "longitude": 124.832,
+        "capacity_or_notes": "Critical rain-induced landslide zone; monitor tension cracks and slope saturation. Nearest listed evacuation center: Brgy. Gaas Barangay Hall & Covered Court (approx. 1196 m from mapped zone boundary).",
+        "nearest_evacuation_center": "Brgy. Gaas Barangay Hall & Covered Court",
+        "distance_to_nearest_center_m": 1196
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[124.832, 10.701], [124.835, 10.695], [124.829, 10.695], [124.832, 10.701]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 9,
+        "name": "Brgy. Villa Solidaridad Foothills",
+        "feature_type": "Landslide",
+        "risk_level": "Moderate",
+        "latitude": 10.728,
+        "longitude": 124.818,
+        "capacity_or_notes": "Moderate translational slide susceptibility on terraced agricultural slopes. Nearest listed evacuation center: Brgy. Gaas Barangay Hall & Covered Court (approx. 1935 m from mapped zone boundary).",
+        "nearest_evacuation_center": "Brgy. Gaas Barangay Hall & Covered Court",
+        "distance_to_nearest_center_m": 1935
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[124.818, 10.7305], [124.8205, 10.7255], [124.8155, 10.7255], [124.818, 10.7305]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 10,
+        "name": "Brgy. Kambonggan Slope Zone",
+        "feature_type": "Landslide",
+        "risk_level": "Moderate",
+        "latitude": 10.662,
+        "longitude": 124.826,
+        "capacity_or_notes": "Moderate rockfall and soil slip potential along hillside barangay access road. Nearest listed evacuation center: Brgy. Candadam Covered Court & Hall (approx. 2241 m from mapped zone boundary).",
+        "nearest_evacuation_center": "Brgy. Candadam Covered Court & Hall",
+        "distance_to_nearest_center_m": 2241
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[124.826, 10.6645], [124.8285, 10.6595], [124.8235, 10.6595], [124.826, 10.6645]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 11,
+        "name": "Brgy. Monterico Rolling Hills",
+        "feature_type": "Landslide",
+        "risk_level": "Low",
+        "latitude": 10.684,
+        "longitude": 124.816,
+        "capacity_or_notes": "Low landslide susceptibility; gentle rolling terrain with stable vegetative cover. Nearest listed evacuation center: Baybay National High School (BNHS) (approx. 977 m from mapped zone boundary).",
+        "nearest_evacuation_center": "Baybay National High School (BNHS)",
+        "distance_to_nearest_center_m": 977
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[124.816, 10.6865], [124.8185, 10.6815], [124.8135, 10.6815], [124.816, 10.6865]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 12,
+        "name": "Brgy. Guadalupe Upland Margin",
+        "feature_type": "Landslide",
+        "risk_level": "Low",
+        "latitude": 10.722,
+        "longitude": 124.804,
+        "capacity_or_notes": "Low slope instability risk; standard drainage maintenance advised. Nearest listed evacuation center: Visayas State University (VSU) Gymnatorium (approx. 2708 m from mapped zone boundary).",
+        "nearest_evacuation_center": "Visayas State University (VSU) Gymnatorium",
+        "distance_to_nearest_center_m": 2708
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[124.804, 10.7245], [124.8065, 10.7195], [124.8015, 10.7195], [124.804, 10.7245]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 13,
+        "name": "Baybay City Gymnasium (Poblacion)",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "latitude": 10.6772,
+        "longitude": 124.8012,
+        "capacity_or_notes": "Capacity: 800 persons | Primary municipal evacuation hub with backup generator and medical station.",
+        "recommended_candidate": false
+      },
+      "geometry": { "type": "Point", "coordinates": [124.8012, 10.6772] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 14,
+        "name": "Baybay National High School (BNHS)",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "latitude": 10.6795,
+        "longitude": 124.8048,
+        "capacity_or_notes": "Preferred candidate among the listed centers based on the supplied mapped hazard polygons. Listed capacity: 1,500 persons (verify).",
+        "recommended_candidate": false
+      },
+      "geometry": { "type": "Point", "coordinates": [124.8048, 10.6795] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 15,
+        "name": "Visayas State University (VSU) Gymnatorium",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "latitude": 10.7458,
+        "longitude": 124.7918,
+        "capacity_or_notes": "Preferred candidate among the listed centers because it is outside all supplied hazard polygons. Listed capacity: 1,500 persons (verify).",
+        "recommended_candidate": true
+      },
+      "geometry": { "type": "Point", "coordinates": [124.7918, 10.7458] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 16,
+        "name": "Brgy. Candadam Covered Court & Hall",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "latitude": 10.6698,
+        "longitude": 124.8058,
+        "capacity_or_notes": "Capacity: 350 persons | Reinforced covered court on elevated ground with potable water supply.",
+        "recommended_candidate": false
+      },
+      "geometry": { "type": "Point", "coordinates": [124.8058, 10.6698] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 17,
+        "name": "Brgy. Kilim Elementary School",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "latitude": 10.6935,
+        "longitude": 124.7982,
+        "capacity_or_notes": "Capacity: 450 persons | Concrete school buildings outside coastal surge zone.",
+        "recommended_candidate": false
+      },
+      "geometry": { "type": "Point", "coordinates": [124.7982, 10.6935] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 18,
+        "name": "Brgy. Gaas Barangay Hall & Covered Court",
+        "feature_type": "Evacuation Center",
+        "risk_level": "Safe",
+        "latitude": 10.7118,
+        "longitude": 124.8315,
+        "capacity_or_notes": "Capacity: 300 persons | Designated safe staging area away from steep escarpment.",
+        "recommended_candidate": false
+      },
+      "geometry": { "type": "Point", "coordinates": [124.8315, 10.7118] }
+    }
+  ]
+}

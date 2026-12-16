@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Interactive hazard and evacuation WebGIS for Baybay City, Leyte.">
+  <title>Baybay City | Hazard & Evacuation WebGIS</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+  <link rel="stylesheet" href="style.css?v=5">
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-title">
+      <h1>Baybay City Interactive Hazard &amp; Evacuation WebGIS</h1>
+      <p>Disaster Risk Reduction &amp; Management (DRRM) Spatial Portal &bull; Baybay City, Leyte</p>
+    </div>
+    <div class="header-badge">CRS: WGS 84 (EPSG:4326)</div>
+  </header>
+
+  <main class="app-main">
+    <aside class="sidebar">
+      <section class="panel-card">
+        <h2>Command Reference Point</h2>
+        <p class="ref-name"><svg viewBox="0 0 36 44" width="18" height="22" aria-hidden="true" style="vertical-align:middle"><path d="M18 42 C14 34 3 23 3 16 A15 15 0 1 1 33 16 C33 23 22 34 18 42Z" fill="#2563eb" stroke="#ffffff" stroke-width="2.5"/><circle cx="18" cy="16" r="5.5" fill="#ffffff"/></svg> Baybay City Hall &amp; CDRRMO</p>
+        <p class="ref-coords">10.6768&deg; N, 124.8003&deg; E</p>
+        <button id="btn-reset-view" class="btn-primary">Zoom to Study Area</button>
+      </section>
+
+      <section class="panel-card">
+        <h2>Filter Layers &amp; Risk Level</h2>
+        <div class="filter-group">
+          <label><input type="checkbox" class="layer-filter" value="Flood" checked /> Flood-Prone Zones</label>
+          <label><input type="checkbox" class="layer-filter" value="Landslide" checked /> Landslide-Prone Areas</label>
+          <label><input type="checkbox" class="layer-filter" value="Evacuation Center" checked /> Evacuation Centers</label>
+        </div>
+        <div class="risk-select">
+          <label for="risk-filter">Risk Level Filter:</label>
+          <select id="risk-filter">
+            <option value="ALL">All Risk Levels</option>
+            <option value="High">High Risk Only</option>
+            <option value="Moderate">Moderate Risk Only</option>
+            <option value="Low">Low Risk Only</option>
+            <option value="Safe">Safe (Evacuation Centers)</option>
+          </select>
+        </div>
+      </section>
+
+      <section class="panel-card">
+        <h2>Map Legend</h2>
+        <ul class="legend-list">
+          <li><span class="swatch flood-shape"></span> Flood-prone area (square)</li>
+          <li><span class="swatch landslide-shape"></span> Landslide-prone area (triangle)</li>
+          <li><span class="swatch high"></span> High Risk</li>
+          <li><span class="swatch moderate"></span> Moderate Risk</li>
+          <li><span class="swatch low"></span> Low Risk</li>
+          <li><span class="legend-evac">⛑</span> Evacuation center</li>
+          <li><span class="legend-evac preferred-legend">⛑<span>★</span></span> Preferred evacuation center (verify)</li>
+          <li><span class="legend-location"><svg viewBox="0 0 36 44" width="18" height="22" aria-hidden="true" style="vertical-align:middle"><path d="M18 42 C14 34 3 23 3 16 A15 15 0 1 1 33 16 C33 23 22 34 18 42Z" fill="#2563eb" stroke="#ffffff" stroke-width="2.5"/><circle cx="18" cy="16" r="5.5" fill="#ffffff"/></svg></span> CDRRMO reference location (blue pin)</li>
+          <li><span class="swatch distance-line"></span> Flood-prone area to nearest evacuation center</li>
+          <li><span class="swatch landslide-distance-line"></span> Landslide-prone area to nearest evacuation center</li>
+        </ul>
+      </section>
+
+      <section class="panel-card">
+        <h2>Preferred Evacuation-Center Candidate</h2>
+        <p><strong><span class="legend-evac preferred-legend">⛑<span>★</span></span> Visayas State University (VSU) Gymnatorium</strong></p>
+        <p class="ref-coords">10.7458&deg; N, 124.7918&deg; E</p>
+        <p class="candidate-note">Outside the supplied hazard polygons. Nearest mapped zone: low-risk Pangasungan Lower Plain, approximately 254 m away; nearest moderate/high-risk zone is approximately 3.33 km away. Verify current designation, capacity, and route with Baybay CDRRMO.</p>
+      </section>
+
+      <section class="panel-card feature-list-panel">
+        <h2>Spatial Features (<span id="feature-count">0</span>)</h2>
+        <div class="summary-pills" id="summary-pills">
+          <span class="pill high">High: <strong id="count-high">0</strong></span>
+          <span class="pill moderate">Mod: <strong id="count-mod">0</strong></span>
+          <span class="pill low">Low: <strong id="count-low">0</strong></span>
+          <span class="pill safe">Safe: <strong id="count-safe">0</strong></span>
+        </div>
+        <input type="text" id="search-input" class="search-input" placeholder="Search barangay or facility..." />
+        <ul id="feature-list" class="feature-list"></ul>
+      </section>
+    </aside>
+
+    <section class="map-wrapper">
+      <div id="map"></div>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    <span>Advanced ICT for Geodetic Engineering &bull; Final WebGIS Project</span>
+    <span>
+      Data Sources: Baybay City DRRMO, MGB &amp; PAGASA Hazard Maps &bull;
+      Download <a href="./data/hazard_evacuation.geojson" download="hazard_evacuation.geojson" class="footer-link">GeoJSON</a>
+      &bull;
+      <a href="./data/hazard_evacuation.csv" download="hazard_evacuation.csv" class="footer-link">CSV</a>
+    </span>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="script.js?v=5"></script>
+</body>
+</html>

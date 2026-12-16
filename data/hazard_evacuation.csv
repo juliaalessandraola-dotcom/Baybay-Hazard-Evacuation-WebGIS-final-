@@ -1,0 +1,19 @@
+id,name,feature_type,risk_level,latitude,longitude,capacity_or_notes,nearest_evacuation_center,distance_to_nearest_center_m,recommended_candidate
+1,Brgy. Sabang Coastal Floodplain,Flood,High,10.6745,124.7965,"Severe storm surge and riverine overflow risk during typhoons; immediate evacuation required.",Baybay City Gymnasium (Poblacion),305,
+2,Brgy. Poblacion Zone 1–4 Lowlands,Flood,High,10.6778,124.7995,"Frequent urban drainage overflow and Pagbanganan River backflow during heavy rainfall.",Baybay City Gymnasium (Poblacion),0,
+3,Brgy. Candadam Flood Zone,Flood,Moderate,10.6685,124.8035,"Moderate sheet flooding along low-lying rice fields and creek channels.",Brgy. Candadam Covered Court & Hall,33,
+4,Brgy. Kilim Coastal & Creek Basin,Flood,Moderate,10.692,124.7955,"Moderate flood susceptibility near creek outlet and coastal highway.",Brgy. Kilim Elementary School,77,
+5,Brgy. Pangasungan Lower Plain,Flood,Low,10.7415,124.792,"Low flood risk; localized waterlogging only during extreme prolonged monsoon rains.",Visayas State University (VSU) Gymnatorium,254,
+6,Brgy. Hipusngo Agricultural Basin,Flood,Low,10.659,124.812,"Minor surface runoff accumulation; generally passable for light vehicles.",Brgy. Candadam Covered Court & Hall,1076,
+7,Brgy. Gaas Mountain Slope Sector,Landslide,High,10.715,124.838,"Steep weathered volcanic slopes along Baybay-Abuyog road; high debris-flow hazard.",Brgy. Gaas Barangay Hall & Covered Court,384,
+8,Brgy. Bitanhuan Upland Ridge,Landslide,High,10.698,124.832,"Critical rain-induced landslide zone; monitor tension cracks and slope saturation.",Brgy. Gaas Barangay Hall & Covered Court,1196,
+9,Brgy. Villa Solidaridad Foothills,Landslide,Moderate,10.728,124.818,"Moderate translational slide susceptibility on terraced agricultural slopes.",Brgy. Gaas Barangay Hall & Covered Court,1935,
+10,Brgy. Kambonggan Slope Zone,Landslide,Moderate,10.662,124.826,"Moderate rockfall and soil slip potential along hillside barangay access road.",Brgy. Candadam Covered Court & Hall,2241,
+11,Brgy. Monterico Rolling Hills,Landslide,Low,10.684,124.816,"Low landslide susceptibility; gentle rolling terrain with stable vegetative cover.",Baybay National High School (BNHS),977,
+12,Brgy. Guadalupe Upland Margin,Landslide,Low,10.722,124.804,"Low slope instability risk; standard drainage maintenance advised.",Visayas State University (VSU) Gymnatorium,2708,
+13,Baybay City Gymnasium (Poblacion),Evacuation Center,Safe,10.6772,124.8012,"Capacity: 800 persons | Primary municipal evacuation hub with backup generator and medical station.",,,FALSE
+14,Baybay National High School (BNHS),Evacuation Center,Safe,10.6795,124.8048,"Preferred candidate among the listed centers based on the supplied mapped hazard polygons. Listed capacity: 1500 persons (verify).",,,FALSE
+15,Visayas State University (VSU) Gymnatorium,Evacuation Center,Safe,10.7458,124.7918,"Preferred candidate among the listed centers because it is outside all supplied hazard polygons. Listed capacity: 1500 persons (verify).",,,TRUE
+16,Brgy. Candadam Covered Court & Hall,Evacuation Center,Safe,10.6698,124.8058,"Capacity: 350 persons | Reinforced covered court on elevated ground with potable water supply.",,,FALSE
+17,Brgy. Kilim Elementary School,Evacuation Center,Safe,10.6935,124.7982,"Capacity: 450 persons | Concrete school buildings outside coastal surge zone.",,,FALSE
+18,Brgy. Gaas Barangay Hall & Covered Court,Evacuation Center,Safe,10.7118,124.8315,"Capacity: 300 persons | Designated safe staging area away from steep escarpment.",,,FALSE
